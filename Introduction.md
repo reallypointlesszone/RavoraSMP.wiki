@@ -31,20 +31,20 @@ Esta Wiki está disponível em mais de um idioma:
 
 *Recomenda-se seguir essa ordem ao navegar!*
 
-### ☀️ Despertando no RavoraSMP
+- ☀️ **Despertando no RavoraSMP:**
 Guia para novos jogadores, com instruções iniciais e recomendações importantes.
 
-### 🔁 Ciclos e Seasons
+- 🔁 **Ciclos e Seasons:**
 Explica como funciona a progressão do servidor ao longo do tempo e como as Seasons refletem o estado de cada Ciclo.
 
-### 🔗 Integração com Discord
+- 🔗 **Integração com Discord:**
 Mostra como o servidor conecta o Minecraft ao Discord e como os jogadores interagem entre as plataformas.
 
-### 🎒 Conteúdo Customizado
+- 🎒 **Conteúdo Customizado:**
 Informações sobre as adições customizadas e como elas se integram à jogabilidade.
 
-### 📜 Lore do Servidor
+- 📜 **Lore do Servidor:**
 Apresenta os conceitos narrativos que moldam Ravora.
 
-### 📏 Regras e Diretrizes
+- 📏 **Regras e Diretrizes:**
 Define os limites... eu acho.
