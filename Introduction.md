@@ -3,7 +3,7 @@
 Aqui você pode consultar toda a documentação do servidor, incluindo explicações sobre mecânicas, sistemas, progressão, lore e conteúdos customizados.
 Recomendamos que a documentação seja lida com atenção antes de iniciar sua jornada no RavoraSMP. Assim, você entende melhor como o servidor funciona e aproveita a experiência sem confusão ou surpresas.
 
-## Resumo do servidor
+## Resumo do Servidor
 
 Antes de explorar os outros tópicos da Wiki, é importante entender o que é o RavoraSMP.
 
