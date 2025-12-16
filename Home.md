@@ -48,3 +48,6 @@ Apresenta os conceitos narrativos que moldam Ravora.
 
 - 📏 **Regras e Diretrizes:**
 Define os limites... eu acho.
+
+- 🌳 **Como Entrar:**
+Passos necessários para entrar no servidor e informações importantes.
