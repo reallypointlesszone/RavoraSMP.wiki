@@ -24,8 +24,8 @@ Além disso, o servidor é totalmente integrado ao nosso servidor do Discord, co
 
 Esta Wiki está disponível em mais de um idioma:
 
-- 🇧🇷 **Português (Brasil)** — versão principal  
-- 🇺🇸 **Inglês** — disponível em páginas equivalentes
+- 🇧🇷 **Português (Brasil)** - versão principal  
+- 🇺🇸 **Inglês** - disponível em páginas equivalentes
 
 ## Navegação da Wiki
 
