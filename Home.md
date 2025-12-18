@@ -1,4 +1,5 @@
-<img width="1013" height="316" alt="ravorawikihome2" src="https://github.com/user-attachments/assets/aca19470-17ba-4a99-b27f-220157b14973" />
+<img width="1519" height="473" alt="ravorawikihomenew" src="https://github.com/user-attachments/assets/d8613ead-80a9-4f86-861b-97b1a62978d1" />
+
 
 # Seja bem-vindo à Wiki oficial do RavoraSMP!
 
