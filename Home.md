@@ -1,3 +1,5 @@
+<img width="1013" height="316" alt="ravorawikihome2" src="https://github.com/user-attachments/assets/aca19470-17ba-4a99-b27f-220157b14973" />
+
 # Seja bem-vindo à Wiki oficial do RavoraSMP!
 
 Está é a documentação oficial do servidor. Aqui você encontra todas as informações que precisa, incluindo explicações sobre mecânicas, sistemas, progressão, lore e conteúdos customizados.
