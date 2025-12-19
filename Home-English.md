@@ -26,7 +26,7 @@ In addition, the server is fully integrated with our Discord server, connecting 
 
 This Wiki is available in more than one language:
 
-- 🇧🇷 **Portuguese (Brazil)** - main version  
+- 🇧🇷 **Portuguese (Brazil)** - main version [(Home)](https://github.com/reallypointlesszone/RavoraSMP/wiki)
 - 🇺🇸 **English** - available in equivalent pages
 
 ## Wiki Navigation
